@@ -1,13 +1,28 @@
 @import url("https://googleapis.com");
+* {
+  box-sizing: border-box;
+}
 
 :root {
   --var-bg-color: #ffffff;
-  --var-hover-color:#E8C591;
-  --var-bg-nav-color: #FDEEE8;
-  
+  --var-hover-color: #e8c591;
+  --var-bg-nav-color: #fdeee8;
+  --var-btn-hover: #211f1f;
   --font-family-1:
     "Josefin Sans", Arial, Helvetica, "Nimbus Sans L", sans-serif;
   --font-family-fjalla:
     "Fjalla One", Arial, Helvetica, "Nimbus Sans L", sans-serif;
-
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+.web-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.main-web-content {
+  flex-grow: 1;
 }
