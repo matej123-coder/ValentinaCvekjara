@@ -1,4 +1,5 @@
-@import url("https://googleapis.com");
+@import url("https://fonts.googleapis.com/css2?family=Fjalla+One&family=Josefin+Sans:wght@400;500;600;700&display=swap");
+
 * {
   box-sizing: border-box;
 }
@@ -7,16 +8,23 @@
   --var-bg-color: #ffffff;
   --var-hover-color: #e8c591;
   --var-bg-nav-color: #fdeee8;
-  --var-btn-hover: #211f1f;
-  --font-family-1:
+  --var-btn-color: #211f1f;
+  --font-family-josefin:
     "Josefin Sans", Arial, Helvetica, "Nimbus Sans L", sans-serif;
   --font-family-fjalla:
     "Fjalla One", Arial, Helvetica, "Nimbus Sans L", sans-serif;
+  --header-padding-inline: 5rem;
+  --header-padding-block: 3rem;
+  --font-size-nav: 15px;
 }
 html,
 body {
   margin: 0;
   padding: 0;
+}
+.header {
+  padding-block: var(--header-padding-block);
+  padding-inline: var(--header-padding-inline);
 }
 .web-container {
   display: flex;
@@ -25,4 +33,37 @@ body {
 }
 .main-web-content {
   flex-grow: 1;
+}
+.navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-list ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 3rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list ul li {
+  display: flex;
+  align-items: center;
+}
+
+.nav-list ul li a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: var(--var-btn-color);
+  font-family: var(--font-family-fjalla);
+  font-size: var(--font-size-nav);
+  line-height: 24px;
+  font-weight: normal;
+  font-style: normal;
+  text-transform: uppercase;
+  letter-spacing: 0.156em;
 }

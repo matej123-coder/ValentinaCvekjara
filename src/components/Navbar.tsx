@@ -1,7 +1,34 @@
 import React from "react";
 
 const Navbar = () => {
-  return <div>Navbar</div>;
+  return (
+    <header className="header">
+      <div className="navbar-container">
+        <div className="logo">
+          <img src="../public/logo.png" alt="Vale Cvekjara" />
+        </div>
+        <div className="nav-list">
+          <ul>
+            <li>
+              <a href="/">Home</a>
+            </li>
+            <li>
+              <a href="/about-us">About Us</a>
+            </li>
+            <li>
+              <a href="/our-services">Our Services</a>
+            </li>
+            <li>
+              <a href="/our-services">Gallery </a>
+            </li>
+          </ul>
+        </div>
+        <div className="btn-primary">
+          <button>Contact</button>
+        </div>
+      </div>
+    </header>
+  );
 };
 
 export default Navbar;
