@@ -23,8 +23,10 @@ const Navbar = () => {
             </li>
           </ul>
         </div>
-        <div className="btn-primary">
-          <button>Contact</button>
+        <div className="btn-wrapper">
+          <a href="/about-us" className="btn-primary">
+            Contact
+          </a>
         </div>
       </div>
     </header>
