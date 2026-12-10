@@ -1,5 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Fjalla+One&family=Josefin+Sans:wght@400;500;600;700&display=swap");
-
+@import url("https://fonts.googleapis.com/css2?family=Petit+Formal+Script&display=swap");
 * {
   box-sizing: border-box;
 }
@@ -7,20 +7,31 @@
 :root {
   --var-bg-color: #ffffff;
   --var-hover-color: #a7896a;
+  --var-subtitle-color: #9b6b39;
   --var-bg-nav-color: #fdeee8;
   --var-btn-color: #211f1f;
   --font-family-josefin:
     "Josefin Sans", Arial, Helvetica, "Nimbus Sans L", sans-serif;
   --font-family-fjalla:
     "Fjalla One", Arial, Helvetica, "Nimbus Sans L", sans-serif;
+  --font-family-petit:
+    "Petit Formal Script", Arial, Helvetica, "Nimbus Sans L", sans-serif;
   --header-padding-inline: 5rem;
   --header-padding-block: 3rem;
   --font-size-nav: 15px;
+  --font-size-subtitle: 18px;
+  --font-size-h3: 30px;
+  --font-size-h2: 50px;
 }
 html,
 body {
   margin: 0;
   padding: 0;
+}
+h2 {
+  font-size: var(--font-size-h2);
+  font-weight: normal;
+  margin-block: 0.6em;
 }
 .header {
   padding-block: var(--header-padding-block);
@@ -106,5 +117,20 @@ body {
 }
 .btn-primary.small-button {
   padding: 0 30px !important  ;
+  text-align: center;
+}
+.content-subtitle {
+  color: var(--var-subtitle-color);
+  font-family: var(--font-family-petit);
+  font-size: var(--font-size-subtitle);
+  letter-spacing: 5px;
+}
+.image-content {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+.content-header {
   text-align: center;
 }

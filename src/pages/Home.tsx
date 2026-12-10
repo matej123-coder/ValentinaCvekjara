@@ -10,10 +10,12 @@ function Home() {
             <p>crafting beauty since 1997</p>
           </div>
           <div className="content-header">
-            <h3>Floristry & Decor Creative Studio</h3>
+            <h2>
+              Floristry & Decor <br /> Creative Studio
+            </h2>
           </div>
         </div>
-        <div className="btn-wrapper">
+        <div className="btn-wrapper ">
           <a href="/about" className="btn-primary small-button">
             Send Flowers
           </a>
