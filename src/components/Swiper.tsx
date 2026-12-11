@@ -19,9 +19,6 @@ export default function SwiperComponent() {
       spaceBetween={0}
       slidesPerView={1}
       effect="fade"
-      fadeEffect={{
-        crossFade: true,
-      }}
       speed={1500}
       loop={true}
       autoplay={{

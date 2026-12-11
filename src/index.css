@@ -20,7 +20,7 @@
   --header-padding-block: 3rem;
   --font-size-nav: 15px;
   --font-size-subtitle: 18px;
-  --font-size-h3: 30px;
+  --font-size-h3: 28px;
   --font-size-h2: 50px;
 }
 html,
@@ -33,6 +33,30 @@ h2 {
   font-weight: normal;
   margin-block: 0.6em;
   line-height: 4.2rem;
+}
+h3 {
+  font-size: var(--font-size-h3);
+  font-weight: lighter;
+  color: #3c3834;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-family: var(--font-family-fjalla);
+  line-height: 3.2rem;
+}
+.section-padding {
+  padding-top: max(3rem, 6vw);
+  padding-bottom: max(3rem, 6vw);
+}
+.container-section {
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  align-items: center;
 }
 .header {
   padding-block: var(--header-padding-block);
