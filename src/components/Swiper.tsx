@@ -1,10 +1,8 @@
-// import Swiper core and required modules
 import { Navigation, Pagination, Autoplay } from "swiper/modules";
 
 import { Swiper, SwiperSlide } from "swiper/react";
 import { EffectFade } from "swiper/modules";
 
-// Import Swiper styles
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
@@ -14,7 +12,6 @@ import "swiper/css/effect-fade";
 export default function SwiperComponent() {
   return (
     <Swiper
-      // install Swiper modules
       modules={[Navigation, Pagination, Autoplay, EffectFade]}
       spaceBetween={0}
       slidesPerView={1}
@@ -80,3 +77,38 @@ export default function SwiperComponent() {
     </Swiper>
   );
 }
+export const SwiperBigImageComponent = () => {
+  return (
+    <Swiper
+      modules={[Navigation, Autoplay]}
+      navigation={{
+        nextEl: ".custom-button-next",
+        prevEl: ".custom-button-prev",
+      }}
+      spaceBetween={0}
+      slidesPerView={1}
+      speed={1500}
+      loop={true}
+      className="swiper-big-image"
+    >
+      {[1, 2, 3, 4].map((index) => (
+        <SwiperSlide>
+          <div className="big-image">
+            <img
+              src={`/public/swiper-big-${index}.jpg`}
+              alt="Birthday Flowers"
+            />
+          </div>
+        </SwiperSlide>
+      ))}
+      <div className="arrow-container">
+        <div className="custom-button-prev">
+          <img src="/src/assets/arrow-left.svg" alt="Previous" />
+        </div>
+        <div className="custom-button-next">
+          <img src="/src/assets/arrow-right.svg" alt="Next" />
+        </div>
+      </div>
+    </Swiper>
+  );
+};

@@ -9,8 +9,8 @@ const TwoImageSection = () => {
                 your one & only <br /> flower shop
               </h3>
             </div>
-            <div className="content-subtitle">
-              <p>crafting beauty since 1997</p>
+            <div className="content-subtitle small">
+              <p>Crafting beauty since 1997</p>
             </div>
           </div>
           <div className="images">

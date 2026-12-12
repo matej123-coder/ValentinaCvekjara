@@ -1,4 +1,5 @@
 import SwiperComponent from "../components/Swiper";
+import { SwiperBigImage } from "../components/SwiperBigImage";
 import TwoImageSection from "../components/TwoImageSection";
 
 function Home() {
@@ -6,6 +7,7 @@ function Home() {
     <>
       <SwiperComponent />
       <TwoImageSection />
+      <SwiperBigImage />
     </>
   );
 }
