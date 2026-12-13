@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Fjalla+One&family=Josefin+Sans:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Fjalla+One&family=Josefin+Sans:wght@300;400;500;600;700&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Petit+Formal+Script&display=swap");
 * {
   box-sizing: border-box;
@@ -234,15 +234,15 @@ h3 {
 .swiper-big-image .custom-button-next img,
 .swiper-big-image .custom-button-prev img {
   color: black;
-  width: 24px;
-  height: 24px;
+  width: 23px;
+  height: 23px;
 }
 .swiper-big-image .custom-button-next,
 .swiper-big-image .custom-button-prev {
   background: var(--var-bg-color);
   color: var(--var-h3-color);
   transition: all 0.5s ease;
-  padding: 1rem;
+  padding: 0.8rem;
   cursor: pointer;
 }
 
@@ -255,9 +255,23 @@ h3 {
   align-items: center;
 
   position: absolute;
-  bottom: 0;
-
+  bottom: 4px;
   right: 0;
 
   z-index: 10;
+}
+.paragraph-col {
+  font-family: var(--font-family-josefin);
+  width: 100%;
+  max-width: 450px;
+  font-weight: 300;
+  text-align: center;
+  color: #544e48;
+  font-size: 20px;
+}
+.container-padding--t {
+  padding-top: 3rem;
+}
+.padding-text--b {
+  padding-bottom: 1.5rem;
 }
