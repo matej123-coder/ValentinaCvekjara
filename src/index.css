@@ -49,15 +49,18 @@ h3 {
   padding-bottom: max(4rem, 8vw);
 }
 .container-section {
-  padding-left: 2rem;
-  padding-right: 2rem;
+  padding-left: 16%;
+  padding-right: 16%;
 }
 .row {
   display: flex;
   flex-wrap: wrap;
-  gap: 5rem;
+  gap: clamp(2rem, 5vw, 5rem);
   justify-content: center;
   align-items: center;
+}
+.no-wrap {
+  flex-wrap: nowrap !important;
 }
 .header {
   background-color: var(--var-bg-color);
@@ -205,7 +208,7 @@ h3 {
 }
 .italic-title-header h3 {
   font-family: var(--font-family-petit);
-  font-size: 42px;
+  font-size: clamp(28px, 3vw, 41px);
   letter-spacing: 0.05em;
   text-transform: capitalize;
 }
@@ -270,8 +273,32 @@ h3 {
   font-size: 20px;
 }
 .container-padding--t {
-  padding-top: 3rem;
+  padding-top: 2.3rem;
 }
 .padding-text--b {
   padding-bottom: 1.5rem;
+}
+
+.small-image img {
+  object-fit: cover;
+  width: 100%;
+  max-width: 267px;
+  height: auto;
+}
+
+@media (max-width: 1215px) {
+  .column {
+    flex-direction: column !important;
+    width: 100%;
+  }
+  .small-image {
+    width: 100%;
+  }
+  .small-image img {
+    max-width: 100%;
+    height: 460px;
+  }
+  .italic-title h3 {
+    margin-top: 0;
+  }
 }
