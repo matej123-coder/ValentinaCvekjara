@@ -48,6 +48,9 @@ h3 {
   padding-top: max(4rem, 8vw);
   padding-bottom: max(4rem, 8vw);
 }
+.section-padding-t {
+  padding-top: max(4rem, 8vw);
+}
 .container-section {
   padding-left: 16%;
   padding-right: 16%;
@@ -196,6 +199,7 @@ h3 {
   flex-wrap: wrap;
   justify-content: center;
 }
+
 .italic-title {
   font-size: var(--font-size-subtitle);
   color: var(--var-subtitle-color);
@@ -212,6 +216,7 @@ h3 {
   letter-spacing: 0.05em;
   text-transform: capitalize;
 }
+
 .swiper-big-image {
   width: 100%;
   max-width: 1252px;
@@ -301,4 +306,25 @@ h3 {
   .italic-title h3 {
     margin-top: 0;
   }
+}
+@media (max-width: 1268px) {
+  .bottom-title br {
+    display: none;
+  }
+}
+.instagram-link {
+  color: var(--var-btn-color);
+  font-family: var(--font-family-fjalla);
+  font-size: var(--font-size-subtitle);
+  text-transform: uppercase;
+  letter-spacing: 0.156em;
+}
+.instagram-link a {
+  text-decoration: none;
+  color: var(--var-subtitle-color);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.instagram-link a:hover {
+  color: var(--var-btn-color);
 }
