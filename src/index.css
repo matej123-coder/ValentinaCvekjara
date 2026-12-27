@@ -51,6 +51,9 @@ h3 {
 .section-padding-t {
   padding-top: max(4rem, 8vw);
 }
+.section-padding-b {
+  padding-bottom: max(4rem, 8vw);
+}
 .container-section {
   padding-left: 16%;
   padding-right: 16%;
@@ -280,6 +283,9 @@ h3 {
 .container-padding--t {
   padding-top: 2.3rem;
 }
+.container-padding-block {
+  padding-block: 2.3rem;
+}
 .padding-text--b {
   padding-bottom: 1.5rem;
 }
@@ -327,4 +333,7 @@ h3 {
 }
 .instagram-link a:hover {
   color: var(--var-btn-color);
+}
+.bg-section-color {
+  background-color: #fcece5;
 }
