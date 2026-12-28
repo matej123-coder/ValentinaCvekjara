@@ -275,6 +275,7 @@ h3 {
   font-family: var(--font-family-josefin);
   width: 100%;
   max-width: 450px;
+  line-height: 28px;
   font-weight: 300;
   text-align: center;
   color: #544e48;

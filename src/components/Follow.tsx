@@ -1,6 +1,6 @@
 const Follow = () => {
   return (
-    <section className="section-padding-t">
+    <section className="section-padding-b">
       <div className="container-section">
         <div className="italic-title row-column ">
           <div className="italic-title-header">

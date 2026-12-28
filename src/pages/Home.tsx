@@ -9,8 +9,8 @@ function Home() {
     <>
       <SwiperComponent />
       <TwoImageSection />
-      <OneImageSection />
       <SwiperBigImage />
+      <OneImageSection />
       <Follow />
     </>
   );

@@ -1,16 +1,25 @@
 const OneImageSection = () => {
   return (
-    <section className="section-padding-b ">
-      <div className="container-section bg-section-color container-padding-block">
-        <div className="row">
-          <div className="content">
+    <section className="section-padding ">
+      <div className="container-section ">
+        <div className="row no-wrap column">
+          <div className="italic-title">
             <div className="content-header">
               <h3>
-                your one & only <br /> flower shop
+                Love and beauty <br />
+                are in the air
               </h3>
             </div>
-            <div className="content-subtitle small">
-              <p>Crafting beauty since 1997</p>
+            <div className="paragraph-col padding-text--b">
+              <p>
+                Flowers always make people better, happier, and more helpful;
+                they are sunshine, food and medicine for the soul.
+              </p>
+            </div>
+            <div className="btn-wrapper ">
+              <a href="/gallery" className="btn-primary small-button">
+                See Gallery
+              </a>
             </div>
           </div>
           <div className="images">
