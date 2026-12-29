@@ -54,6 +54,9 @@ h3 {
 .section-padding-b {
   padding-bottom: max(4rem, 8vw);
 }
+.section-padding-b-small {
+  padding-bottom: 1.5rem;
+}
 .container-section {
   padding-left: 16%;
   padding-right: 16%;
@@ -336,5 +339,39 @@ h3 {
   color: var(--var-btn-color);
 }
 .bg-section-color {
-  background-color: #fcece5;
+  background-color: #fefbfa;
+}
+.footer-padding {
+  padding-top: 40px;
+  padding-bottom: 70px;
+}
+.footer-logo {
+  margin-top: 40px;
+  margin-bottom: 30px;
+}
+.footer-logo img {
+  width: 262px;
+  height: auto;
+}
+
+.privacy-info {
+  text-decoration: none;
+  color: var(--var-btn-color);
+  font-family: var(--font-family-josefin);
+  font-size: 15px;
+  font-weight: 700;
+
+  transition: all 0.3s ease;
+}
+.privacy-info:hover {
+  color: var(--var-hover-color);
+}
+.web-info {
+  padding-top: 3.2rem;
+}
+.policy-info {
+  color: #544e48;
+  font-size: 14px;
+  line-height: 26px;
+  letter-spacing: 0.04em;
 }

@@ -18,7 +18,7 @@ const OneImageSection = () => {
             </div>
             <div className="btn-wrapper ">
               <a href="/gallery" className="btn-primary small-button">
-                See Gallery
+                See Services
               </a>
             </div>
           </div>

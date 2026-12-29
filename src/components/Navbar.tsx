@@ -2,9 +2,11 @@ const Navbar = () => {
   return (
     <header className="header">
       <div className="navbar-container">
-        <div className="logo">
-          <img src="../public/logo.png" alt="Vale Cvekjara" />
-        </div>
+        <a href="#">
+          <div className="logo">
+            <img src="../public/logo.png" alt="Vale Cvekjara" />
+          </div>
+        </a>
         <div className="nav-list">
           <ul>
             <li>
