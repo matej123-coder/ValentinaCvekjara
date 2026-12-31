@@ -1,11 +1,13 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Lottie } from "lottie-react";
 import animationData from "../assets/preloader.json";
 
 const PRELOADER_KEY = "preloaderCompletedAt";
 const TWO_HOURS = 2 * 60 * 60 * 1000;
-
-const Preloader = () => {
+interface PreloaderProps {
+  onComplete: () => void;
+}
+const Preloader = ({ onComplete }: PreloaderProps) => {
   const [isExiting, setIsExiting] = useState(false);
   const [isVisible, setIsVisible] = useState(() => {
     const lastCompleted = localStorage.getItem(PRELOADER_KEY);
@@ -19,7 +21,11 @@ const Preloader = () => {
     localStorage.setItem(PRELOADER_KEY, Date.now().toString());
     setIsExiting(true);
   };
-
+  useEffect(() => {
+    if (!isVisible) {
+      onComplete();
+    }
+  }, [isVisible, onComplete]);
   if (!isVisible) return null;
 
   return (

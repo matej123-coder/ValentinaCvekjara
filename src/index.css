@@ -13,6 +13,9 @@
   --var-nav-border: #f4e7e0;
   --var-bg-nav-color: #fdeee8;
   --var-btn-color: #211f1f;
+  --scrollbar-track: #fdeee8;
+  --scrollbar-thumb: #a7896a;
+  --scrollbar-thumb-hover: #9b6b39;
   --font-family-josefin:
     "Josefin Sans", Arial, Helvetica, "Nimbus Sans L", sans-serif;
   --font-family-fjalla:
@@ -32,6 +35,18 @@ html,
 body {
   margin: 0;
   padding: 0;
+}
+
+body::-webkit-scrollbar {
+  width: 9px;
+}
+
+body::-webkit-scrollbar-track {
+  background-color: var(--scrollbar-track);
+}
+
+body::-webkit-scrollbar-thumb {
+  background-color: var(--scrollbar-thumb);
 }
 
 h2 {
@@ -531,4 +546,29 @@ h3 {
 .preloader > div {
   width: 250px;
   height: 250px;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-color: #f4e7e0;
+  z-index: 999998;
+  pointer-events: none;
+  animation: page-flash 0.8s cubic-bezier(0.76, 0, 0.24, 1) forwards;
+}
+
+@keyframes page-flash {
+  0% {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  35% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    visibility: hidden;
+  }
 }
