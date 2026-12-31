@@ -31,7 +31,7 @@ export default function SwiperComponent() {
             <img src="/public/slider-1.jpg" alt="" />
           </div>
           <div className="image-content">
-            <div className="content">
+            <div className="content align-center">
               <div className="content-subtitle">
                 <p>crafting beauty since 1997</p>
               </div>
@@ -55,7 +55,7 @@ export default function SwiperComponent() {
             <img src="/public/slider-2.jpg" alt="" />
           </div>
           <div className="image-content">
-            <div className="content">
+            <div className="content align-center">
               <div className="content-subtitle">
                 <p>crafting beauty since 1997</p>
               </div>

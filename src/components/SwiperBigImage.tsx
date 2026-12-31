@@ -21,7 +21,8 @@ export const SwiperBigImage = () => {
             <div className="italic-title row-column ">
               <div className="italic-title-header">
                 <h3>
-                  We’ve Unlimited Flower <br />
+                  <span className="macedonian-script">We've unlimited</span>{" "}
+                  <br />
                   Collections
                 </h3>
               </div>
